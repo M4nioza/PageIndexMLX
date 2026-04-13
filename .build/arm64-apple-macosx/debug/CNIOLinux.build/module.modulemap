@@ -1,4 +1,0 @@
-module CNIOLinux {
-    umbrella header "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/checkouts/swift-nio/Sources/CNIOLinux/include/CNIOLinux.h"
-    export *
-}

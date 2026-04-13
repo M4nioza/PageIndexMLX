@@ -1,4 +1,0 @@
-module yyjson {
-    umbrella header "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/checkouts/yyjson/src/yyjson.h"
-    export *
-}
