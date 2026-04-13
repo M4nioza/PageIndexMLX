@@ -2,6 +2,7 @@
 .xcodebuild/
 build/
 .build/
+.vscode/
 *.app
 *.dSYM
 
