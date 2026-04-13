@@ -1,6 +1,7 @@
 # Build artifacts
 .xcodebuild/
 build/
+.build/
 *.app
 *.dSYM
 
