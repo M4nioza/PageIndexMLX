@@ -1,0 +1,19 @@
+{
+  "": {
+    "swift-dependencies": "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/arm64-apple-macosx/debug/MLXFast.build/primary.swiftdeps"
+  },
+  "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/checkouts/mlx-swift/Source/MLXFast/MLXFast.swift": {
+    "dependencies": "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/arm64-apple-macosx/debug/MLXFast.build/MLXFast.d",
+    "object": "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/arm64-apple-macosx/debug/MLXFast.build/MLXFast.swift.o",
+    "swiftmodule": "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/arm64-apple-macosx/debug/MLXFast.build/MLXFast~partial.swiftmodule",
+    "swift-dependencies": "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/arm64-apple-macosx/debug/MLXFast.build/MLXFast.swiftdeps",
+    "diagnostics": "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/arm64-apple-macosx/debug/MLXFast.build/MLXFast.dia"
+  },
+  "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/checkouts/mlx-swift/Source/MLXFast/MLXFastKernel.swift": {
+    "dependencies": "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/arm64-apple-macosx/debug/MLXFast.build/MLXFastKernel.d",
+    "object": "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/arm64-apple-macosx/debug/MLXFast.build/MLXFastKernel.swift.o",
+    "swiftmodule": "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/arm64-apple-macosx/debug/MLXFast.build/MLXFastKernel~partial.swiftmodule",
+    "swift-dependencies": "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/arm64-apple-macosx/debug/MLXFast.build/MLXFastKernel.swiftdeps",
+    "diagnostics": "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/arm64-apple-macosx/debug/MLXFast.build/MLXFastKernel.dia"
+  }
+}

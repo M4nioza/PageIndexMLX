@@ -1,0 +1,82 @@
+{
+  "": {
+    "swift-dependencies": "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/arm64-apple-macosx/debug/MLXEmbedders.build/primary.swiftdeps"
+  },
+  "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/checkouts/mlx-swift-lm/Libraries/MLXEmbedders/BaseConfiguration.swift": {
+    "dependencies": "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/arm64-apple-macosx/debug/MLXEmbedders.build/BaseConfiguration.d",
+    "object": "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/arm64-apple-macosx/debug/MLXEmbedders.build/BaseConfiguration.swift.o",
+    "swiftmodule": "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/arm64-apple-macosx/debug/MLXEmbedders.build/BaseConfiguration~partial.swiftmodule",
+    "swift-dependencies": "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/arm64-apple-macosx/debug/MLXEmbedders.build/BaseConfiguration.swiftdeps",
+    "diagnostics": "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/arm64-apple-macosx/debug/MLXEmbedders.build/BaseConfiguration.dia"
+  },
+  "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/checkouts/mlx-swift-lm/Libraries/MLXEmbedders/Configuration.swift": {
+    "dependencies": "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/arm64-apple-macosx/debug/MLXEmbedders.build/Configuration.d",
+    "object": "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/arm64-apple-macosx/debug/MLXEmbedders.build/Configuration.swift.o",
+    "swiftmodule": "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/arm64-apple-macosx/debug/MLXEmbedders.build/Configuration~partial.swiftmodule",
+    "swift-dependencies": "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/arm64-apple-macosx/debug/MLXEmbedders.build/Configuration.swiftdeps",
+    "diagnostics": "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/arm64-apple-macosx/debug/MLXEmbedders.build/Configuration.dia"
+  },
+  "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/checkouts/mlx-swift-lm/Libraries/MLXEmbedders/EmbeddingModel.swift": {
+    "dependencies": "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/arm64-apple-macosx/debug/MLXEmbedders.build/EmbeddingModel.d",
+    "object": "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/arm64-apple-macosx/debug/MLXEmbedders.build/EmbeddingModel.swift.o",
+    "swiftmodule": "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/arm64-apple-macosx/debug/MLXEmbedders.build/EmbeddingModel~partial.swiftmodule",
+    "swift-dependencies": "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/arm64-apple-macosx/debug/MLXEmbedders.build/EmbeddingModel.swiftdeps",
+    "diagnostics": "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/arm64-apple-macosx/debug/MLXEmbedders.build/EmbeddingModel.dia"
+  },
+  "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/checkouts/mlx-swift-lm/Libraries/MLXEmbedders/Extensions/MLXArray+Helper.swift": {
+    "dependencies": "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/arm64-apple-macosx/debug/MLXEmbedders.build/MLXArray+Helper.d",
+    "object": "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/arm64-apple-macosx/debug/MLXEmbedders.build/MLXArray+Helper.swift.o",
+    "swiftmodule": "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/arm64-apple-macosx/debug/MLXEmbedders.build/MLXArray+Helper~partial.swiftmodule",
+    "swift-dependencies": "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/arm64-apple-macosx/debug/MLXEmbedders.build/MLXArray+Helper.swiftdeps",
+    "diagnostics": "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/arm64-apple-macosx/debug/MLXEmbedders.build/MLXArray+Helper.dia"
+  },
+  "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/checkouts/mlx-swift-lm/Libraries/MLXEmbedders/Load.swift": {
+    "dependencies": "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/arm64-apple-macosx/debug/MLXEmbedders.build/Load.d",
+    "object": "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/arm64-apple-macosx/debug/MLXEmbedders.build/Load.swift.o",
+    "swiftmodule": "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/arm64-apple-macosx/debug/MLXEmbedders.build/Load~partial.swiftmodule",
+    "swift-dependencies": "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/arm64-apple-macosx/debug/MLXEmbedders.build/Load.swiftdeps",
+    "diagnostics": "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/arm64-apple-macosx/debug/MLXEmbedders.build/Load.dia"
+  },
+  "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/checkouts/mlx-swift-lm/Libraries/MLXEmbedders/Models.swift": {
+    "dependencies": "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/arm64-apple-macosx/debug/MLXEmbedders.build/Models.d",
+    "object": "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/arm64-apple-macosx/debug/MLXEmbedders.build/Models.swift.o",
+    "swiftmodule": "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/arm64-apple-macosx/debug/MLXEmbedders.build/Models~partial.swiftmodule",
+    "swift-dependencies": "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/arm64-apple-macosx/debug/MLXEmbedders.build/Models.swiftdeps",
+    "diagnostics": "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/arm64-apple-macosx/debug/MLXEmbedders.build/Models.dia"
+  },
+  "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/checkouts/mlx-swift-lm/Libraries/MLXEmbedders/Models/Bert.swift": {
+    "dependencies": "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/arm64-apple-macosx/debug/MLXEmbedders.build/Bert.d",
+    "object": "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/arm64-apple-macosx/debug/MLXEmbedders.build/Bert.swift.o",
+    "swiftmodule": "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/arm64-apple-macosx/debug/MLXEmbedders.build/Bert~partial.swiftmodule",
+    "swift-dependencies": "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/arm64-apple-macosx/debug/MLXEmbedders.build/Bert.swiftdeps",
+    "diagnostics": "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/arm64-apple-macosx/debug/MLXEmbedders.build/Bert.dia"
+  },
+  "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/checkouts/mlx-swift-lm/Libraries/MLXEmbedders/Models/Gemma3.swift": {
+    "dependencies": "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/arm64-apple-macosx/debug/MLXEmbedders.build/Gemma3.d",
+    "object": "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/arm64-apple-macosx/debug/MLXEmbedders.build/Gemma3.swift.o",
+    "swiftmodule": "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/arm64-apple-macosx/debug/MLXEmbedders.build/Gemma3~partial.swiftmodule",
+    "swift-dependencies": "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/arm64-apple-macosx/debug/MLXEmbedders.build/Gemma3.swiftdeps",
+    "diagnostics": "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/arm64-apple-macosx/debug/MLXEmbedders.build/Gemma3.dia"
+  },
+  "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/checkouts/mlx-swift-lm/Libraries/MLXEmbedders/Models/NomicBert.swift": {
+    "dependencies": "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/arm64-apple-macosx/debug/MLXEmbedders.build/NomicBert.d",
+    "object": "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/arm64-apple-macosx/debug/MLXEmbedders.build/NomicBert.swift.o",
+    "swiftmodule": "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/arm64-apple-macosx/debug/MLXEmbedders.build/NomicBert~partial.swiftmodule",
+    "swift-dependencies": "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/arm64-apple-macosx/debug/MLXEmbedders.build/NomicBert.swiftdeps",
+    "diagnostics": "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/arm64-apple-macosx/debug/MLXEmbedders.build/NomicBert.dia"
+  },
+  "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/checkouts/mlx-swift-lm/Libraries/MLXEmbedders/Models/Qwen3.swift": {
+    "dependencies": "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/arm64-apple-macosx/debug/MLXEmbedders.build/Qwen3.d",
+    "object": "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/arm64-apple-macosx/debug/MLXEmbedders.build/Qwen3.swift.o",
+    "swiftmodule": "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/arm64-apple-macosx/debug/MLXEmbedders.build/Qwen3~partial.swiftmodule",
+    "swift-dependencies": "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/arm64-apple-macosx/debug/MLXEmbedders.build/Qwen3.swiftdeps",
+    "diagnostics": "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/arm64-apple-macosx/debug/MLXEmbedders.build/Qwen3.dia"
+  },
+  "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/checkouts/mlx-swift-lm/Libraries/MLXEmbedders/Pooling.swift": {
+    "dependencies": "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/arm64-apple-macosx/debug/MLXEmbedders.build/Pooling.d",
+    "object": "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/arm64-apple-macosx/debug/MLXEmbedders.build/Pooling.swift.o",
+    "swiftmodule": "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/arm64-apple-macosx/debug/MLXEmbedders.build/Pooling~partial.swiftmodule",
+    "swift-dependencies": "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/arm64-apple-macosx/debug/MLXEmbedders.build/Pooling.swiftdeps",
+    "diagnostics": "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/arm64-apple-macosx/debug/MLXEmbedders.build/Pooling.dia"
+  }
+}

@@ -1,0 +1,3 @@
+module NIOEmbedded {
+    header "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/arm64-apple-macosx/debug/NIOEmbedded.build/include/NIOEmbedded-Swift.h"
+}

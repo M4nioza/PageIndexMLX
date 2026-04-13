@@ -1,0 +1,26 @@
+{
+  "": {
+    "swift-dependencies": "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/arm64-apple-macosx/debug/PageIndexMLX.build/primary.swiftdeps"
+  },
+  "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/Sources/PageIndexMLX/App.swift": {
+    "dependencies": "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/arm64-apple-macosx/debug/PageIndexMLX.build/App.d",
+    "object": "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/arm64-apple-macosx/debug/PageIndexMLX.build/App.swift.o",
+    "swiftmodule": "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/arm64-apple-macosx/debug/PageIndexMLX.build/App~partial.swiftmodule",
+    "swift-dependencies": "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/arm64-apple-macosx/debug/PageIndexMLX.build/App.swiftdeps",
+    "diagnostics": "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/arm64-apple-macosx/debug/PageIndexMLX.build/App.dia"
+  },
+  "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/Sources/PageIndexMLX/ContentView.swift": {
+    "dependencies": "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/arm64-apple-macosx/debug/PageIndexMLX.build/ContentView.d",
+    "object": "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/arm64-apple-macosx/debug/PageIndexMLX.build/ContentView.swift.o",
+    "swiftmodule": "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/arm64-apple-macosx/debug/PageIndexMLX.build/ContentView~partial.swiftmodule",
+    "swift-dependencies": "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/arm64-apple-macosx/debug/PageIndexMLX.build/ContentView.swiftdeps",
+    "diagnostics": "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/arm64-apple-macosx/debug/PageIndexMLX.build/ContentView.dia"
+  },
+  "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/Sources/PageIndexMLX/DocumentGraphWindow.swift": {
+    "dependencies": "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/arm64-apple-macosx/debug/PageIndexMLX.build/DocumentGraphWindow.d",
+    "object": "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/arm64-apple-macosx/debug/PageIndexMLX.build/DocumentGraphWindow.swift.o",
+    "swiftmodule": "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/arm64-apple-macosx/debug/PageIndexMLX.build/DocumentGraphWindow~partial.swiftmodule",
+    "swift-dependencies": "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/arm64-apple-macosx/debug/PageIndexMLX.build/DocumentGraphWindow.swiftdeps",
+    "diagnostics": "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/arm64-apple-macosx/debug/PageIndexMLX.build/DocumentGraphWindow.dia"
+  }
+}

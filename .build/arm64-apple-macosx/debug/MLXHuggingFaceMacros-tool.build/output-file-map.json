@@ -1,0 +1,12 @@
+{
+  "": {
+    "swift-dependencies": "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/arm64-apple-macosx/debug/MLXHuggingFaceMacros-tool.build/primary.swiftdeps"
+  },
+  "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/checkouts/mlx-swift-lm/Libraries/MLXHuggingFaceMacros/HuggingFaceIntegrationMacros.swift": {
+    "dependencies": "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/arm64-apple-macosx/debug/MLXHuggingFaceMacros-tool.build/HuggingFaceIntegrationMacros.d",
+    "object": "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/arm64-apple-macosx/debug/MLXHuggingFaceMacros-tool.build/HuggingFaceIntegrationMacros.swift.o",
+    "swiftmodule": "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/arm64-apple-macosx/debug/MLXHuggingFaceMacros-tool.build/HuggingFaceIntegrationMacros~partial.swiftmodule",
+    "swift-dependencies": "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/arm64-apple-macosx/debug/MLXHuggingFaceMacros-tool.build/HuggingFaceIntegrationMacros.swiftdeps",
+    "diagnostics": "/Users/mariuszmurawski/Desktop/Assistant/PageIndexMLX/.build/arm64-apple-macosx/debug/MLXHuggingFaceMacros-tool.build/HuggingFaceIntegrationMacros.dia"
+  }
+}

@@ -1,0 +1,19 @@
+# Build artifacts
+.xcodebuild/
+build/
+*.app
+*.dSYM
+
+# Swift Package Manager
+.swiftpm/
+Package.resolved
+
+# macOS
+.DS_Store
+
+# Logs
+logs/
+*.log
+
+# Model cache (shouldn't be committed)
+Library/Application Support/PageIndexApp/models/
