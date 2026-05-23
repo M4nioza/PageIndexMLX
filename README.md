@@ -1,6 +1,6 @@
 # PageIndex MLX
 
-A 100% native macOS RAG (Retrieval-Augmented Generation) application that runs entirely on Apple Silicon. Built with Swift and MLX, it enables document indexing and conversational AI without any Python dependencies.
+A 100% native macOS application that runs entirely on Apple Silicon. Built with Swift and MLX, it enables document indexing and conversational AI without any Python dependencies.
 
 ![macOS](https://img.shields.io/badge/macOS-14%2B-purple)
 ![Swift](https://img.shields.io/badge/Swift-5.10-blue)
